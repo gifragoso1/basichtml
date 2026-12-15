@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+
+  <title>Articles | Your Name</title>
+  <meta
+    name="description"
+    content="Read short articles by Your Name about semantic HTML, multi-page websites, and accessible web forms."
+  >
+  <meta name="author" content="Your Name">
+
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Articles | Your Name">
+  <meta
+    property="og:description"
+    content="Notes on semantic HTML, website structure, and accessibility."
+  >
+
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+</head>
+
+<body>
+  <a href="#main-content">Skip to main content</a>
+
+  <header class="site-header">
+    <p class="site-name">Your Name</p>
+
+    <nav aria-label="Main navigation">
+      <ul>
+        <li><a href="index.html">Home</a></li>
+        <li><a href="projects.html">Projects</a></li>
+        <li><a href="articles.html" aria-current="page">Articles</a></li>
+        <li><a href="contact.html">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main id="main-content">
+    <header class="page-header">
+      <h1>Articles</h1>
+      <p>Short notes from my frontend development learning journey.</p>
+    </header>
+
+    <nav aria-label="Article contents">
+      <ul>
+        <li><a href="#semantic-html">Why Semantic HTML Matters</a></li>
+        <li><a href="#multiple-pages">Building a Multi-Page Website</a></li>
+        <li><a href="#accessible-forms">Creating Accessible Forms</a></li>
+      </ul>
+    </nav>
+
+    <article id="semantic-html" class="article">
+      <h2>Why Semantic HTML Matters</h2>
+      <p>
+        Semantic HTML describes the purpose of content. Elements such as
+        <code>&lt;nav&gt;</code>, <code>&lt;main&gt;</code>, and
+        <code>&lt;article&gt;</code> help communicate a document's structure
+        to browsers, assistive technologies, and developers.
+      </p>
+      <p>
+        Choose elements for their meaning rather than their default
+        appearance. CSS can control presentation later.
+      </p>
+    </article>
+
+    <article id="multiple-pages" class="article">
+      <h2>Building a Multi-Page Website</h2>
+      <p>
+        A simple multi-page website uses separate HTML files connected
+        by links. Relative paths such as <code>projects.html</code>
+        work when the files are in the same directory.
+      </p>
+      <p>
+        Keep navigation consistent across every page and give each
+        page a descriptive title and a clear main heading.
+      </p>
+    </article>
+
+    <article id="accessible-forms" class="article">
+      <h2>Creating Accessible Forms</h2>
+      <p>
+        Every form control should have a descriptive label. Connect
+        a label's <code>for</code> attribute to the matching control's
+        <code>id</code>.
+      </p>
+      <p>
+        Use appropriate input types, identify required fields, and
+        provide instructions that do not rely on placeholder text alone.
+      </p>
+    </article>
+  </main>
+
+  <footer class="site-footer">
+    <p><small>&copy; 2026 Your Name. All rights reserved.</small></p>
+  </footer>
+</body>
+</html>
